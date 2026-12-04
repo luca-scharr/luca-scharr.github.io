@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <title>Luca Scharr · Computer vision · University of Bern</title>
+  <style>
+    @font-face {font-family: Plex; font-weight: 400; src: url('/fonts/ibm-plex-sans-latin-400-normal.woff2')}
+    @font-face {font-family: Plex; font-weight: 500; src: url('/fonts/ibm-plex-sans-latin-500-normal.woff2')}
+    text {font-family: Plex, Arial, sans-serif}
+  </style>
+  <rect width="1200" height="630" fill="#faf9f6"/>
+  <rect x="72" y="70" width="66" height="66" rx="33" fill="#e8f0eb"/>
+  <text x="105" y="113" text-anchor="middle" font-size="27" font-weight="500" fill="#23786c">LS</text>
+  <text x="72" y="238" font-size="64" font-weight="500" letter-spacing="-2" fill="#24332f">Luca Scharr</text>
+  <text x="72" y="312" font-size="39" fill="#23786c">Understanding how machines see.</text>
+  <text x="72" y="385" font-size="24" fill="#616d68">Understanding machine learning · Correspondence estimation</text>
+  <text x="72" y="423" font-size="24" fill="#616d68">Visual world modeling · Computer vision</text>
+  <path d="m816 382 108-63 108 63-108 63z" fill="#bdd8cc"/>
+  <path d="m848 312 108-63 108 63-108 63z" fill="#8ab7a8"/>
+  <path d="m880 242 108-63 108 63-108 63z" fill="#397d6d"/>
+  <path d="m906 242 82-48 82 48-82 48z" fill="none" stroke="#e8f0eb" stroke-width="2"/>
+  <path d="m947 218 82 48m-82 0 82-48" fill="none" stroke="#e8f0eb" opacity=".6" stroke-width="2"/>
+  <path d="M72 508h1056" stroke="#dedfd7"/>
+  <text x="72" y="560" font-size="22" fill="#616d68">Computer Vision Group · University of Bern</text>
+</svg>
